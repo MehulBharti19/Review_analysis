@@ -1,0 +1,27 @@
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+build/
+dist/
+*.egg-info/
+*.egg
+*.sqlite3
+*.db
+*.log
+*.pot
+*.mo
+*.cover
+coverage/
+*.ipynb_checkpoints
+.pytest_cache/
+*.cache
+/.vscode/
+/.idea/
+*.DS_Store
+# model and vectorizer artifacts
+*.joblib
+*.pkl
+/.env
